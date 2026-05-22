@@ -3,7 +3,7 @@ set -euo pipefail
 
 NAMESPACE_PREFIX="workshop"
 DOMAIN="nstsdc.org"
-IMAGE="registry.nstsdc.org:5000/workshop-box:latest"
+IMAGE="192.168.136.145:30500/workshop-box:latest"
 SSH_HOST="nst-n1.$DOMAIN"
 
 usage() {
